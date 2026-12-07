@@ -29,7 +29,7 @@ Please see the [wiki page](https://github.com/tinyvision-ai-inc/UPduino-v3.0/wik
 * tinyFPGA bootloader compatible 
 
 Here are some resources for you:
-* [Documentation](https://upduino.readthedocs.io/) (beyond what's on this GitHub)
+* [Documentation](https://docs.tinyvision.ai/upduino) (beyond what's on this GitHub)
 * [Discord channel](https://discord.gg/3qbXujE)
 * [Schematic](./Board/v3.0/UPduino_v3.0.pdf)
 * [AssemblyDrawing](./Board/v3.0/UPduino_v3.0Assembly.html)

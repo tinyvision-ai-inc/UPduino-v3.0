@@ -1,13 +1,14 @@
 # .readthedocs.yml
-# Read the Docs configuration file
-# See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
+# The UPduino documentation has moved to https://docs.tinyvision.ai/upduino.
+# Read the Docs now publishes only redirect pages to it, written by docs/rtd_redirects.py.
+# The sources stay in docs/source, and the new site is built from them.
+# See https://docs.readthedocs.io/en/stable/config-file/v2.html
 
-# Required
 version: 2
 
-# Build documentation in the docs/ directory with Sphinx
-sphinx:
-  configuration: docs/source/conf.py
-
-# Optionally build your docs in additional formats such as PDF and ePub
-formats: all
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.12"
+  commands:
+    - python3 docs/rtd_redirects.py "$READTHEDOCS_OUTPUT/html"
